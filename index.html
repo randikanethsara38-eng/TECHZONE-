@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechZone Gadget Store</title>
+    <style>
+          /* General Setup */
+        body {
+            background-color: #000000; /* White Body */
+            color: #ffffff;
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+                }
+
+        /* Scrolling Shop Name */
+        .marquee-header {
+            background-color: #1a1a1a;
+            color: #00fbff;
+            padding: 10px 0;
+            font-size: 34px;
+            font-weight: bold;
+            border-bottom: 2px solid #333;
+        }
+
+      /* HEADER */
+       header{
+             background:linear-gradient(135deg,#0d6efd,#020617);
+             padding:60px 20px;
+             text-align:center;
+             box-shadow:0 10px 25px rgba(0,0,0,.25);
+         }
+
+       header h1{
+             font-size:42px;
+             margin-bottom:10px;
+             letter-spacing:2px;
+         }
+
+       header p{
+            font-size:18px;
+            color:#cbd5e1;
+        }
+
+
+
+        /* Navigation Bar */
+        nav {
+            background-color: #111;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #444;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00fbff;
+        }
+
+        /* Sections */
+        section {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #00fbff;
+            border-bottom: 2px solid #00fbff;
+            display:left:5px solid #3b82f6;
+            margin-bottom: 30px;
+        }
+
+        /* Product Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #111;
+            border: 1px solid #333;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #00fbff;
+        }
+
+        .card img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 20px;
+            color: #00fbff;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .availability {
+            font-size: 14px;
+            color: #00ff88;
+        }
+         /* Buy Now Button Color Changed to Red */
+        .buy-btn {
+            background-color: #ff0000;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+       
+         .badge {
+            background-color: #ff3333;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            position: absolute;
+        }
+        /* Special Highlights */
+        .promo-banner {
+            background: linear-gradient(90deg, #ff0055, #7000ff);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Shop Name Scrolling -->
+    <div class="marquee-header">
+        <marquee scrollamount="8">| TECHZONE GADGET STORE SRI LANKA  — The Future of Electronics is Here!|</marquee>
+    </div>
+  
+<header>
+   <h1>TECHZONE GADGET STORE</h1>
+   <p>Premium Gadgets • Trusted Quality • Best Prices</p>
+</header>
+
+    
+    <!-- Navigation -->
+    <nav>
+        <a href="#offers">SPECIAL OFFERS</a>
+        <a href="#new-arrivals">NEW ARRIVALS</a>
+        <a href="#smartphones">SMARTPHONES</a>
+        <a href="#laptops">LAPTOPS</a>
+        <a href="#audio">AUDIO & HEADPHONES</a>
+        <a href="#watches">SMARTWATCHES/ WEARABLES</a>
+        <a href="#gaming">GAMING</a>
+    </nav>
+
+    <!-- Special Offers Section -->
+    <section id="offers">
+        <h2>SPECIAL OFFERS</h2>
+    <div class="promo-banner">
+        <h1>FLASH SALE: 20% OFF ALL SMARTWATCHES</h1>
+        <p>0nly 30 days left</p>
+       </div>
+
+        <div class="grid">
+            <div class="card">
+                <h3>25% Off:IQOO Tablet Pro</h3>
+                <img src="https://androplus.jp/wp/wp-content/uploads/2023/06/iqp01.jpg" alt="Offer 1">
+                <p>High performance for artists and students.</p>
+                <div class="price">Rs. 80,000 </div>
+                <div class="availability">Only 5 Left!</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <h3>Bundle: Home Office Kit</h3>
+                <img src="https://m.media-amazon.com/images/I/71c2UQSvabL.jpg" alt="Offer 2"> 
+                <p>Includes wireless mouse & keyboard.</p>
+                <div class="price">Rs.2,000</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <h3>30% Off: Wired Headset</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5XOP36XUA48euZy4voHsu-RDdM6COUz8t1Q&s" alt="Offer 3">
+                <p>Perfect audio clarity for daily meetings.</p>
+                <div class="price">Rs.3,500</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section id="new-arrivals">
+        <h2> NEW ARRIVALS</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>iPhone 17 Pro Max</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKN2BZBfBI9T_dfwuhOxpBpV-9tpl2FD6IYGEz4hHxAA&s" alt="New 1">
+                <p>The strongest titanium design with A17 chip.</p>
+                <div class="price">Rs.450,000</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <h3>VR BOX</h3>
+                <img src="https://m.media-amazon.com/images/I/41LoFYbIkSL._AC_UF350,350_QL80_.jpg" alt="New 2">
+                <p>super big screen effect 3D videos</p>
+                <div class="price">Rs.11,000</div>
+                <button class="buy-btn">Coming Soon</button>
+            </div>
+            <div class="card">
+                <h3>Ultra Smartwatch 9 series</h3>    
+                 <h3>(Golden Edition)</h3>
+                <img src="https://www.clockswally.com/cdn/shop/files/rn-image_picker_lib_temp_161e8cef-868b-463e-9c32-99ca37ee5333.jpg?v=1698575566" alt="New 3">
+                <p>Dual-band GPS and 36-hour battery life.</p>
+                <div class="price">Rs.5,500</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Smartphones Section -->
+    <section id="smartphones">
+        <h2>SMARTPHONES</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Oppo A12</h3>
+                <img src="https://gadgetstore.com.bd/wp-content/uploads/2025/01/Oppo-A12-464-600x600.jpg" alt="Phone">                <p>Experience the ultimate AI phone.</p>
+                <div class="price">Rs.18,000</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <h3>ZTE Blade A35</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXcE65UXYfzrfygG0962VbhbjsO5uiRVamXQ&s" alt="Phone"> 
+                <p>Compact design with 48-hour battery life.</p>  
+                <div class="price">Rs.36,000</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <h3>Realme 09</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8DTaZuT5bCvJWOZU_RtHF9xt0sFIpq63bIw&s" alt="Phone 3">
+                <p>Premium features at an affordable price.</p>
+                <div class="price">Rs.64,00</div>
+                <div class="availability">Out of Stock</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Laptops Section -->
+    <section id="laptops">
+        <h2>LAPTOPS</h2>
+        <div class="grid">
+            <div class="card">
+                 <h3>ASUS Vivobook 15</h3>
+                 <img src="https://static-media.laptopoutlet.co.uk/catalog/product/8/2/82263c8c3470e786357392d3afdea8f8.jpg?height=650" alt="Laptop">
+                <p>Supercharged by M3 chip, incredibly thin.</p>
+                <div class="price">Rs.148,000</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <h3>DELL Vostro 3520</h3>
+                <img src="https://www.thetechoutlet.co.uk/cdn/shop/files/DellLatitude3520i511thGenLaptop_7a940a8e-2ce0-4db2-a195-a9e8e59c6492_1200x1200.jpg?v=1702922343" alt="Laptop">              
+                <p>Premium 2-in-1 laptop for professionals.</p>
+                <div class="price">Rs.180,000</div>
+                <div class="availability">Limited Stock</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <h3>HP Laptop core i5</h3>
+                <img src="https://lifemobile.lk/wp-content/uploads/2021/05/HP-15-DA2037TU-01.jpg" alt="Laptop">
+                <p>Perfect balance between power and price.</p>
+                <div class="price">Rs.210,000</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audio Section -->
+    <section id="audio">
+        <h2>AUDIO & HEADPHONES</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Havit Over Ear Wireless Headphones (White)</h3>
+                <img src="https://bigdeals.lk/uploads/product/normal/bdlpi62dbn.webp" alt="Headphone"
+                <p>Industry-leading noise cancellation.</p>
+                <div class="price">Rs.4,000</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <h3>Wireless Earbuts i12</h3>
+                <img src="https://img.drz.lazcdn.com/static/lk/p/7cd3497da978a6429e77ba0a887aa1c6.jpg_720x720q80.jpg" alt="Earbuds"> 
+                <p>Rebuilt for even richer audio.</p>
+                <div class="price">Rs.2,000</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <h3>Portable Wireless speaker</h3>
+                <img src="https://megadeals.lk/wp-content/uploads/2026/03/ChatGPT-Image-Mar-23-2026-11_45_52-AM.png" alt="Speaker">             
+                <p>Portable waterproof speaker with deep bass.</p>
+                <div class="price">Rs.3,000</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+   
+</section>
+<!-- Smartwatches Section -->
+    <section id="watches">
+        <h2>SMARTWATCHES/ WEARABLES</h2>
+            <div class="grid">
+            <div class="card">
+               <h3>Blood pressure Smartwach</h3>
+                <img src="https://free-eye.com/wp-content/uploads/2021/12/AMAZFIT-BAND-6.jpg" alt="Watch">             
+                <p>Track your heart rate and sleep patterns.</p>
+                <div class="price">Rs.6,500</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>
+                                       
+            </div>
+            <div class="card">
+                <h3>HUAWEI SmartWatch D2</h3>
+                <img src="https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-d2/0220/all/0804/img/huawei-watch-d-2-black-front.jpg" alt="Watch">
+                <p>Premium titanium body with GPS..</p>
+                <div class="price">Rs.4,800</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>  
+            </div>
+            <div class="card">
+                <h3>T300 Ultra Smartwatches</h3>
+                <img src="https://static-01.daraz.lk/p/6cb2ad1a1c7e6fcbee722448ef7dac57.jpg" alt="Watch">
+                <p>A simple and lightweight fitness tracker.</p>
+                <div class="price">Rs.1,800</div>
+                <div class="availability">Limited Stock</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+
+ </section>
+<!-- Gaming Section -->
+    <section id="gaming">
+        <h2>GAMING</h2>
+        <div class="grid">
+            <div class="card">
+               <h3>Xbox Carbon Black Controller</h3>
+                <img src="https://static-01.daraz.lk/p/4be306f132cbd7f287e6c0d7f5b07588.jpg" alt="Controller">"              
+                <p>Low-latency controller for PC and Console.</p>
+                <div class="price">Rs.3,650</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>
+                                       
+            </div>
+            <div class="card">
+                <h3>New Hyperspeed USB Gaming Mouse</h3>
+                <img src="https://img.drz.lazcdn.com/g/kf/S96973b022e004b4aac1dba9e52b7f506G.jpg_960x960q80.jpg_.webp" alt="Mouse">              
+                <p>High DPI sensor for competitive gaming.</p>
+                <div class="price">Rs.2,800</div>
+                <div class="availability">In Stock</div>
+                <button class="buy-btn">Buy Now</button>  
+            </div>
+            <div class="card">
+                <h3>RGB Gaming Keyboard</h3>
+                <img src="https://img.drz.lazcdn.com/static/lk/p/0bd8a6c5c08ab58a4955f8c9bde466dc.jpg_720x720q80.jpg" alt="Mouse">
+                <p>Clicky mechanical keys with macro support.</p>
+                <div class="price">Rs.2,200</div>
+                <div class="availability">Limited Stock</div>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+
+    <footer style="text-align: center; padding: 40px; border-top: 1px solid #333; color: #777;">
+         <p> <font color="white" size= "4"><b>Contact us</b> </p>
+         <p> <font color="white" size= "2">Techzonegadgetstore@gmail.com </p>
+         <p> <font color="white" size= "2">077-1356739   /  041-5321009 </p>
+         <p>&copy; 2026 TechZone Gadget Store. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
